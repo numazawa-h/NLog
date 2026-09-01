@@ -10,6 +10,8 @@ namespace NCommonUtility
     /// log4net拡張クラス
     /// </summary>
     /// <remarks>
+    /// 0.assembly定義
+    /// 　assemblyの定義をしているのでxmlファイル名を変更するためにはこのソースの変更が必要。
     /// 1.グローバルログ
     ///   プログラム開始時に Log.Init()を実行することで、どこからでもログ出力できる。
     ///   ex) Log.Info(),Log.Debug()
