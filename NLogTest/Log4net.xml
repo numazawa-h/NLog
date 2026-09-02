@@ -39,11 +39,9 @@
 
     <!-- 特定のクラスのロッガー指定を変更する -->
     <!-- additivity=false を指定しないと<root>ロッガーも呼ばれる(この場合<level>はこちらの定義が優先される)-->
-    <logger name="NLogTest.Class1" additivity="false">
+    <logger name="NLogTest.Class1" additivity="true">
       <!-- ログレベル -->
       <level value="Trace" />
-      <!-- どのログ出力先を使用するか -->
-      <appender-ref ref="DebugLogDailyAppender" />
     </logger>
 
     <root>

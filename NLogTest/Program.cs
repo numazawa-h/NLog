@@ -13,8 +13,8 @@ namespace NLogTest
         {
             Log.Init();
             Log.Info("stared");
-            Class1 obj1 = new Class1();
-            obj1.method1();
+            Class1 obj = new Class1();
+            obj.method1();
 
             try
             {
@@ -29,10 +29,16 @@ namespace NLogTest
         public static void test1()
         {
             Log.Trace();
+            Class1 obj = new Class1("テスト１");
+            obj.method1();
+            obj.Dispose();
             test2();
         }
         public static void test2()
         {
+            Class1 obj = new Class1("テスト２");
+            obj.method1();
+            obj.Dispose();
             Log.Error("test", new Exception("test"));
         }
     }

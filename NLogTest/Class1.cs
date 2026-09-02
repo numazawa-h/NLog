@@ -8,9 +8,25 @@ using NCommonUtility;
 
 namespace NLogTest
 {
-    internal class Class1
+    public class Class1:IDisposable
     {
-        NLog _log = Log.GetLogger();
+        string _name;
+        NLog _log = null;
+
+        public Class1()
+        {
+            _log = Log.GetLogger();
+        }
+        public Class1(string name)
+        {
+            _name = name;
+            _log = Log.GetLogger(name);
+        }
+
+        public void Dispose()
+        {
+            Log.RemoveLogger(_name);
+        }
 
         public void method1()
         {
